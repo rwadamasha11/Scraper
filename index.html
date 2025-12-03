@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LeadScraperPro</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>LeadScraperPro</h1>
+
+    <form action="/run" method="post">
+        <label>Password</label>
+        <input type="password" name="password" required>
+
+        <label>City</label>
+        <input type="text" name="city" required placeholder="Tel Aviv">
+
+        <label>Keywords (comma separated)</label>
+        <input type="text" name="keywords" placeholder="restaurant, cafe" required>
+
+        <label>How many leads?</label>
+        <input type="number" name="limit" value="10" required>
+
+        <button type="submit">Run</button>
+        <label>Google Sheet URL</label>
+<input type="text" name="sheet_url" required placeholder="https://docs.google.com/...">
+
+    </form>
+</div>
+</body>
+</html>
